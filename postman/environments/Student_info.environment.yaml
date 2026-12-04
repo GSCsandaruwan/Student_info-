@@ -1,0 +1,4 @@
+name: Student_info
+values:
+  - key: server
+    value: 'http://localhost:8000'

@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{server}} /api/students"
+method: GET
+order: 1000
